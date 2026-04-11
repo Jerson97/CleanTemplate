@@ -3,13 +3,13 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.12.35707.178 d17.12
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanTemplate.Application", "CleanTemplate.Application\CleanTemplate.Application.csproj", "{565102D0-46DE-47BE-B3A5-529F30706083}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkingManagementSystem.Application", "ParkingManagementSystem.Application\ParkingManagementSystem.Application.csproj", "{565102D0-46DE-47BE-B3A5-529F30706083}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanTemplate.Domain", "CleanTemplate.Domain\CleanTemplate.Domain.csproj", "{F051F84B-55A7-411E-AD13-317B6DB9001D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkingManagementSystem.Domain", "ParkingManagementSystem.Domain\ParkingManagementSystem.Domain.csproj", "{F051F84B-55A7-411E-AD13-317B6DB9001D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanTemplate.Infrastructure", "CleanTemplate.Infrastructure\CleanTemplate.Infrastructure.csproj", "{B0217306-5093-4977-84DB-473F432FD33A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkingManagementSystem.Infrastructure", "ParkingManagementSystem.Infrastructure\ParkingManagementSystem.Infrastructure.csproj", "{B0217306-5093-4977-84DB-473F432FD33A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanTemplate.WebApi", "CleanTemplate.WebApi\CleanTemplate.WebApi.csproj", "{FDA01EA7-B595-40B4-B8C2-FACFEA770E78}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkingManagementSystem.WebApi", "ParkingManagementSystem.WebApi\ParkingManagementSystem.WebApi.csproj", "{FDA01EA7-B595-40B4-B8C2-FACFEA770E78}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

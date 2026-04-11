@@ -15,7 +15,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\CleanTemplate.Domain\CleanTemplate.Domain.csproj" />
+    <ProjectReference Include="..\ParkingManagementSystem.Domain\ParkingManagementSystem.Domain.csproj" />
+    <ProjectReference Include="..\ParkingManagementSystem.Domain\ParkingManagementSystem.Domain.csproj" />
   </ItemGroup>
 
   <ItemGroup>
